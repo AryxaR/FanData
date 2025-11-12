@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+  <head>
+    <title>Forty by HTML5 UP</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript
+      ><link rel="stylesheet" href="assets/css/noscript.css"
+    /></noscript>
+  </head>
+  <style>
+    /* ----- ESTILO GENERAL ----- */
+    body {
+      background-color: #12182b; /* Fondo oscuro azulado */
+      color: #e0e6f0; /* Texto claro */
+      font-family: "Inter", "Poppins", sans-serif;
+      line-height: 1.8;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ----- SECCIÓN DEL ARTÍCULO ----- */
+    .article-section {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 0 40px;
+    }
+
+    /* ----- TÍTULOS ----- */
+    .article-section h2,
+    .article-section h3,
+    .article-section h4 {
+      color: #ffffff;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .article-section h2 {
+      font-size: 2rem;
+      border-left: 4px solid #5da0ff;
+      padding-left: 10px;
+    }
+
+    .article-section h3 {
+      font-size: 1.5rem;
+      margin-top: 40px;
+    }
+
+    .article-section h4 {
+      font-size: 1.2rem;
+      color: #b8c6e0;
+    }
+
+    /* ----- PÁRRAFOS ----- */
+    .article-section p {
+      margin-bottom: 24px;
+      text-align: justify;
+    }
+
+    /* ----- LISTAS ----- */
+    .article-section ul {
+      margin-left: 20px;
+      margin-bottom: 30px;
+    }
+
+    .article-section li {
+      margin-bottom: 8px;
+    }
+
+    /* ----- ELEMENTOS DESTACADOS ----- */
+    strong {
+      color: #9cc2ff;
+    }
+
+    em {
+      color: #c3c9ff;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #2c3555;
+      margin: 40px 0;
+    }
+
+    /* ----- OTROS CASOS CSS ----- */
+
+    /* Contenedor principal de todo el layout */
+    .casos-similares-container {
+      /* Fondo principal: Un gris azulado oscuro (similar al de la imagen) */
+      background-color: #383c57;
+      color: #ffffff; /* Color de texto predeterminado */
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      padding: 3em 5em; /* Espaciado interno */
+    }
+
+    /* Estilo para el encabezado principal */
+    .casos-similares-container h3 {
+      color: #ffffff;
+      margin-bottom: 2em; /* Más espacio debajo del título principal */
+      font-weight: 600;
+      font-size: 1.8em;
+      text-align: center; /* Centrar el título principal */
+    }
+
+    /* Estilo para cada "fila" o sección de contenido (el equivalente a tus <li>) */
+    .caso-item {
+      display: flex; /* Habilitar Flexbox */
+      align-items: center; /* Alinear verticalmente los ítems al centro */
+      margin-bottom: 4em; /* Espacio entre cada sección de caso */
+      gap: 3em; /* Espacio entre el texto y la imagen/placeholder */
+      padding: 2em 0; /* Padding vertical para cada sección */
+      /* border-top: 1px solid rgba(255, 255, 255, 0.1); Opcional: separador sutil */
+    }
+
+    /* Para alternar la imagen a la derecha o izquierda */
+    .caso-item:nth-child(even) {
+      /* Los ítems pares (2º, 4º, etc.) */
+      flex-direction: row-reverse; /* Invertir el orden: imagen a la izquierda, texto a la derecha */
+    }
+
+    /* Contenido de texto dentro de cada caso */
+    .caso-item .text-content {
+      flex: 2; /* Darle más espacio al texto */
+      padding: 1em; /* Un poco de padding interno */
+    }
+
+    .caso-item strong {
+      display: block;
+      font-size: 1.4em;
+      margin-bottom: 0.5em;
+      color: #ffffff; /* Un blanco puro para el título del caso */
+    }
+
+    .caso-item p {
+      font-size: 1em;
+      line-height: 1.7;
+      color: #e0e0e0; /* Un blanco ligeramente menos brillante para el párrafo */
+    }
+
+    /* Estilo para el placeholder de la imagen/zona vacía */
+    .caso-item .image-placeholder {
+      flex: 1; /* Darle menos espacio al placeholder de la imagen */
+      background-color: #6a6f95; /* Color del placeholder (gris azulado más claro) */
+      min-height: 250px; /* Altura mínima para que se vea el placeholder */
+      display: flex; /* Para centrar el contenido, si lo tuviera */
+      justify-content: center;
+      align-items: center;
+      color: #cccccc;
+      font-style: italic;
+      font-size: 0.9em;
+      text-align: center;
+      border-radius: 5px; /* Un poco de borde redondeado */
+    }
+
+    /* Estilo para el botón "LEARN MORE" */
+    .btn-learn-more {
+      display: inline-block;
+      margin-top: 1.5em;
+      padding: 0.8em 2em;
+      border: 2px solid #ffffff; /* Borde blanco */
+      color: #ffffff;
+      text-decoration: none; /* Quitar subrayado */
+      font-weight: bold;
+      font-size: 0.9em;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: background-color 0.3s ease, color 0.3s ease; /* Transición suave */
+      border-radius: 5px; /* Borde redondeado */
+    }
+
+    .btn-learn-more:hover {
+      background-color: #ffffff;
+      color: #383c57; /* Texto oscuro al pasar el ratón */
+    }
+
+    /* Media Queries para pantallas pequeñas (móviles) */
+    @media (max-width: 768px) {
+      .caso-item {
+        flex-direction: column; /* Apilar texto e imagen en columnas */
+        text-align: center; /* Centrar el texto en móviles */
+        padding: 1em 0;
+        gap: 2em;
+      }
+
+      .caso-item:nth-child(even) {
+        flex-direction: column; /* También apilar para los ítems pares */
+      }
+
+      .caso-item .image-placeholder {
+        width: 100%; /* El placeholder ocupa todo el ancho */
+        min-height: 180px;
+      }
+
+      .casos-similares-container {
+        padding: 2em; /* Reducir padding en móviles */
+      }
+
+      .caso-item .text-content {
+        padding: 0;
+      }
+    }
+    .logoImg {
+			width: 200px;
+		}
+		.logo {
+			margin-top: 5px;
+		}
+  </style>
+  <body class="is-preload">
+    <!-- Wrapper -->
+    <div id="wrapper">
+      				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><img class="logoImg" src="/images/logo.png" alt=""></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Inicio</a></li>
+							<li><a href="contexto.html">Contexto</a></li>
+							<li><a href="fandoms.html">Fandoms</a></li>
+						</ul>
+					</nav>
+
+      <section id="paradoja-de-la-pasion" class="article-section">
+            <h2>La Paradoja de la Pasión</h2>
+            <p>
+            En los fandoms de caricaturas animadas, la pasión por un universo
+            ficticio puede convertirse en un motor de creatividad… pero también en
+            una fuente de desinformación. Plataformas como
+            <strong>Reddit</strong> y <strong>Discord</strong> funcionan como
+            espacios de encuentro donde los fans comparten teorías, posibles
+            filtraciones y análisis. Sin embargo, esa misma inmediatez que
+            alimenta la emoción colectiva tiene un costo:
+            <strong>la precisión informativa</strong>.
+            </p>
+
+            <p>
+            En comunidades donde los usuarios compiten por ser los primeros en
+            compartir novedades, la validación social —a través de “me gusta”,
+            karma o reacciones— puede volverse más importante que la veracidad.
+            Esto crea un fenómeno conocido como
+            <em>la economía de la atención</em>, donde el contenido más rápido y
+            sorprendente gana visibilidad, aunque no siempre sea verdadero.
+            </p>
+
+            <p>
+            Los algoritmos de plataformas como Reddit y Discord fomentan esta
+            dinámica: cuanto más activa es una conversación, más visible se
+            vuelve. De este modo,
+            <strong
+                >una teoría falsa puede volverse viral en cuestión de
+                minutos</strong
+            >, generando expectativas o conflictos dentro del fandom.
+            Posteriormente, aunque se desmienta, el daño ya está hecho: los
+            usuarios recuerdan más la primera impresión que la corrección.
+            </p>
+
+            <p>
+            En palabras simples:
+            <strong>la velocidad supera la veracidad</strong>. La paradoja es que
+            los mismos espacios que unen a los fans por su amor compartido también
+            pueden fragmentarlos a través de rumores o “filtraciones” inventadas.
+            </p>
+
+            <hr />
+
+            <h3>
+            Caso de Estudio: <em>Steven Universe</em> y las Filtraciones Falsas
+            (Reddit y Discord, 2019)
+            </h3>
+
+            <p>
+            Durante la última temporada de
+            <strong>Steven Universe: Future</strong> (Cartoon Network), varias
+            comunidades en Reddit y Discord se llenaron de publicaciones sobre
+            supuestas “filtraciones” del episodio final. Usuarios anónimos
+            publicaron imágenes manipuladas y capturas falsas que “mostraban”
+            escenas nunca antes vistas —como la supuesta muerte de un personaje
+            principal o la aparición de un nuevo villano—.
+            </p>
+
+            <p>
+            Estas publicaciones se compartieron rápidamente en subreddits como
+            <em>r/stevenuniverse</em> y en servidores de Discord dedicados a
+            teorías, donde cientos de fans debatieron durante horas. Sin embargo,
+            cuando Cartoon Network lanzó el episodio real, se comprobó que
+            <strong>todas las filtraciones eran falsas</strong>.
+            </p>
+
+            <p>
+            El problema fue que muchos fans ya habían formado expectativas o
+            emociones intensas basadas en esos rumores. En redes como Twitter y
+            Tumblr se reflejó una mezcla de decepción y enojo hacia quienes
+            difundieron la desinformación.
+            </p>
+
+            <h4>Qué mostró este caso</h4>
+            <ul>
+            <li>
+                La <strong>velocidad</strong> con que circulan teorías en Discord y
+                Reddit puede superar cualquier intento de verificación.
+            </li>
+            <li>
+                La <strong>presión por ser el primero</strong> en compartir
+                novedades genera una competencia informal entre usuarios.
+            </li>
+            <li>
+                Aun cuando la verdad se revela, la
+                <strong>emoción causada por la filtración falsa persiste</strong>,
+                alterando la experiencia colectiva del fandom.
+            </li>
+            </ul>
+
+            <hr />
+
+            <div class="casos-similares-container">
+            <h3>Otros Casos Similares</h3>
+
+            <div class="caso-item">
+                <div class="text-content">
+                <strong>Rick and Morty (2022)</strong>
+                <p>
+                    Circularon filtraciones falsas del guion de la temporada 6 en
+                    Reddit, incluyendo escenas inexistentes y cambios de trama
+                    inventados.
+                </p>
+                </div>
+                <div class="image-placeholder">IMAGEN AQUÍ</div>
+            </div>
+
+            <div class="caso-item">
+                <div class="text-content">
+                <strong>Adventure Time (2018)</strong>
+                <p>
+                    Servidores de Discord divulgaron imágenes “filtradas” del final
+                    antes de su emisión, que resultaron ser fan art retocado.
+                </p>
+                </div>
+                <div class="image-placeholder">IMAGEN AQUÍ</div>
+            </div>
+
+            <div class="caso-item">
+                <div class="text-content">
+                <strong>Gravity Falls (2016)</strong>
+                <p>
+                    Teorías conspirativas sobre un “tercer final secreto” se
+                    viralizaron en Reddit; su origen fue una broma en Discord que se
+                    salió de control.
+                </p>
+                </div>
+                <div class="image-placeholder">IMAGEN AQUÍ</div>
+            </div>
+            </div>
+            <hr />
+
+            <h3>Fuentes Recomendadas</h3>
+            <ul>
+            <li>
+                <em>The spread of true and false news online</em> —
+                <strong>Science</strong> (2018).
+            </li>
+            <li>
+                <em>Why do people share misinformation online?</em> —
+                <strong>Psychology Today</strong> (2020).
+            </li>
+            <li>
+                <em>Speed Versus Accuracy in the Social Media Age</em> —
+                <strong>Harvard Kennedy School Review</strong> (2019).
+            </li>
+            <li>
+                <em>Digital fandoms and participatory culture</em> —
+                <strong>Henry Jenkins, Convergence Culture</strong> (2006).
+            </li>
+            <li>
+                Artículo de <strong>The Conversation</strong>: “Reddit y la cultura
+                de las teorías de conspiración” (2022).
+            </li>
+            </ul>
+      </section>
+
+				<!-- Contact -->
+					<section id="contact">
+						<div class="inner">
+							<section>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<label for="name">Nombre</label>
+											<input type="text" name="name" id="name" />
+										</div>
+										<div class="field half">
+											<label for="email">Correo</label>
+											<input type="text" name="email" id="email" />
+										</div>
+										<div class="field">
+											<label for="message">Mensaje</label>
+											<textarea name="message" id="message" rows="6"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Enviar mensaje" class="primary" /></li>
+										<li><input type="reset" value="Limpiar" /></li>
+									</ul>
+								</form>
+							</section>
+							<section class="split">
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-envelope"></span>
+										<h3>Email</h3>
+										<a href="#">fandata@gmail.com</a>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span><a href="index.html">Inicio</a></span><br />
+										<span><a href="contexto.html">Contexto</a></span><br />
+										<span><a href="fandoms.html">Fandoms</a></span><br />
+									</div>
+            					</section>
+							</section>
+						</div>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+								<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+    </div>
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

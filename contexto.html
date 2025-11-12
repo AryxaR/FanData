@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+  <head>
+    <title>Landing - Forty by HTML5 UP</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript
+      ><link rel="stylesheet" href="assets/css/noscript.css"
+    /></noscript>
+  </head>
+  <style>
+	/*
+ * =================================
+ * ESTILO BASE - Valores Fijos
+ * =================================
+ */
+
+body {
+    /* Colores del diseño: Fondo oscuro, texto principal claro */
+    background-color: #212533; 
+    color: #fcfcfc; 
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+/* El contenedor principal */
+#contexto-general {
+    max-width: 900px;
+    width: 90%;
+    padding: 3em 0; /* Espaciado vertical generoso */
+}
+
+/*
+ * =================================
+ * TIPOGRAFÍA Y ENCABEZADOS
+ * =================================
+ */
+
+h2, h3 {
+    color: #fcfcfc; 
+    font-weight: 600;
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+}
+
+h2 {
+    font-size: 1.8em;
+    /* La línea azul al lado del título, como en la imagen de "La Paradoja de la Pasión" */
+    border-left: 5px solid #96ccff; 
+    padding-left: 0.5em;
+    line-height: 1.2;
+}
+
+#titulos {
+    font-size: 1.3em;
+    font-weight: 400; 
+    color: #96ccff; /* Subtítulos con el color de énfasis (azul claro) */
+}
+
+p {
+    margin-bottom: 1.5em;
+    color: #aaa; /* El texto de párrafo es gris más suave */
+}
+
+strong {
+    color: #fcfcfc; /* El texto en negrita siempre destaca */
+}
+
+/*
+ * =================================
+ * LISTAS Y SEPARADORES
+ * =================================
+ */
+
+.listas {
+    list-style: none; 
+    padding-left: 0;
+    margin-bottom: 2em;
+}
+
+.listas li {
+    padding: 0.3em 0 0.3em 1.5em;
+    position: relative;
+    color: #fcfcfc;
+}
+
+.listas li::before {
+    content: "—"; /* Usamos un guion como un bullet estilizado */
+    color: #96ccff;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+/* Separadores horizontales (HR) */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #30374b; /* Una línea divisoria sutil */
+    margin: 3em 0;
+}
+
+/*
+ * =================================
+ * ESTILO DE TABLA (Basado en 'image_acc647.png')
+ * =================================
+ */
+
+.fandom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2em 0;
+    font-size: 0.95em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.fandom-table th, .fandom-table td {
+    padding: 15px; 
+    text-align: left;
+    border-bottom: 1px solid #30374b; 
+}
+
+.fandom-table th {
+    background-color: #272b38; /* Fondo sutil para el encabezado */
+    color: #fcfcfc;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.fandom-table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+/* Estilo para las filas pares */
+.fandom-table tbody tr:nth-child(even) {
+    background-color: #24293a;
+}
+
+.fandom-table tbody tr:hover {
+    background-color: #343a4e; /* Efecto hover */
+}
+
+.fandom-table td {
+    color: #aaa; /* Color suave para el contenido de la celda */
+}
+
+.fandom-table td strong {
+    color: #fcfcfc;
+}
+
+.logoImg {
+			width: 200px;
+		}
+		.logo {
+			margin-top: 5px;
+		}
+  </style>
+  <body class="is-preload">
+    <!-- Wrapper -->
+    <div id="wrapper">
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><img class="logoImg" src="/images/logo.png" alt=""></a>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Inicio</a></li>
+							<li><a href="contexto.html">Contexto</a></li>
+							<li><a href="fandoms.html">Fandoms</a></li>
+						</ul>
+					</nav>
+
+      <section id="contexto-general" class="article-section">
+        <h2>Contexto General</h2>
+
+        <p>
+          Los <strong>fandoms de caricaturas animadas</strong> son comunidades
+          en línea formadas por fanáticos que comparten intereses sobre una
+          serie, película, creador o personaje animado. Estas comunidades
+          existen en plataformas como:
+        </p>
+
+        <ul class="listas">
+          <li><strong>Reddit</strong></li>
+          <li><strong>Discord</strong></li>
+          <li><strong>X (antes Twitter)</strong></li>
+          <li><strong>TikTok</strong></li>
+          <li><strong>Tumblr</strong></li>
+          <li><strong>Instagram</strong></li>
+          <li><strong>YouTube</strong></li>
+        </ul>
+
+        <p>
+          Pueden surgir desde el amor por una serie (como
+          <em>Steven Universe</em>, <em>Adventure Time</em>,
+          <em>Rick and Morty</em> o <em>My Little Pony</em>), hasta el interés
+          por teorías, fanarts o filtraciones de nuevos episodios.
+        </p>
+
+        <h3 id="titulos">La expansión de los fandoms se ha visto impulsada por:</h3>
+        <ul class="listas">
+          <li>
+            La <strong>facilidad de crear contenido</strong> (memes, teorías,
+            fanfics, videos).
+          </li>
+          <li>
+            El <strong>algoritmo de recomendación</strong>, que amplifica
+            tendencias rápidamente.
+          </li>
+          <li>
+            La <strong>interacción directa</strong> con creadores o estudios.
+          </li>
+        </ul>
+
+        <p>
+          Sin embargo, esta misma velocidad facilita la
+          <strong
+            >propagación de desinformación, rumores o teorías falsas</strong
+          >, que pueden dañar la convivencia o incluso afectar la reputación de
+          artistas y productoras.
+        </p>
+
+        <hr />
+
+        <h2>⚠️ Problemáticas Principales</h2>
+        <p>
+          Aquí tienes problemas específicos que pueden servir como temas de
+          análisis o ejes de investigación:
+        </p>
+
+        <h3 id="titulos">1. 🌀 Desinformación y teorías falsas</h3>
+        <p>
+          Circulación de supuestas “filtraciones” sobre capítulos, muertes de
+          personajes o finales alternativos que nunca existieron.
+          <strong>Ejemplo:</strong> rumores falsos sobre
+          <em>Gravity Falls 3</em>, <em>Inside Job</em> o supuestas
+          “cancelaciones” de series por teorías inventadas. También se destaca
+          la dificultad de distinguir entre <em>fan theories</em> y
+          <em>fake news</em>.
+        </p>
+
+        <h3 id="titulos">2. 🧨 Rumores y acoso a creadores</h3>
+        <p>
+          Los rumores falsos pueden generar campañas de odio contra guionistas,
+          artistas o actores de voz.
+          <strong>Caso real:</strong> el fandom de <em>Steven Universe</em> ha
+          sido señalado por acoso hacia animadores debido a cambios en
+          personajes o historias.
+        </p>
+
+        <h3 id="titulos">3. 💬 Efecto burbuja informativa</h3>
+        <p>
+          Los algoritmos muestran solo contenido afín al gusto del usuario, lo
+          que refuerza creencias erróneas o exageradas. Se crean
+          “micro-realidades” dentro del fandom, donde cada grupo cree tener la
+          “versión verdadera” de lo que ocurre en la serie.
+        </p>
+
+        <h3 id="titulos">4. 🎭 Identidad y pertenencia digital</h3>
+        <p>
+          Ser parte de un fandom da identidad y sentido de comunidad, pero
+          también puede generar polarización y rivalidades entre grupos. Algunos
+          fans se sienten “guardianes” de la obra original y atacan a quienes
+          interpretan la historia de forma diferente.
+        </p>
+
+        <h3 id="titulos">5. 🔥 Viralización y manipulación</h3>
+        <p>
+          Los creadores de contenido (youtubers, tiktokers) pueden crear
+          desinformación deliberadamente para obtener vistas. El contenido
+          emocional (indignación, sorpresa, miedo) suele tener más alcance que
+          el contenido verificado.
+        </p>
+
+        <h3 id="titulos">6. 🧠 Desinformación y pensamiento crítico</h3>
+        <p>
+          La falta de educación digital provoca que los usuarios no verifiquen
+          fuentes. El contenido visual o <em>fanmade</em> se percibe como
+          “oficial” aunque no lo sea.
+        </p>
+
+        <h3 id="titulos">7. 💻 Uso de inteligencia artificial y “deepfakes”</h3>
+        <p>
+          Con la inteligencia artificial, es fácil crear imágenes o videos
+          falsos de caricaturas o supuestos adelantos. Esto complica aún más
+          identificar qué es real y qué no dentro del fandom.
+        </p>
+
+        <h3 id="titulos">8. 🎨 Fanart y propiedad intelectual</h3>
+        <p>
+          Circulan obras de fans atribuidas erróneamente a los creadores
+          originales. Se difunde desinformación cuando se confunde arte fan con
+          material oficial.
+        </p>
+
+        <hr />
+
+        <h2>🧭 Temas o Enfoques Posibles para Desarrollar</h2>
+        <p>
+          Dependiendo de tu propósito (ensayo, investigación, página web o
+          exposición), puedes usar alguno de estos enfoques:
+        </p>
+
+        <table class="fandom-table">
+          <thead>
+            <tr>
+              <th>Enfoque</th>
+              <th>Tema sugerido</th>
+              <th>Posible pregunta guía</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Sociocultural</strong></td>
+              <td>
+                El papel de los fandoms en la construcción de identidades
+                juveniles
+              </td>
+              <td>
+                ¿Cómo influyen los fandoms en la forma en que los jóvenes se
+                relacionan e informan?
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Comunicativo</strong></td>
+              <td>
+                Desinformación y rumor en comunidades digitales de animación
+              </td>
+              <td>
+                ¿Qué mecanismos facilitan la propagación de rumores dentro de
+                los fandoms?
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Tecnológico</strong></td>
+              <td>Algoritmos y viralización en la difusión de fake news</td>
+              <td>
+                ¿Cómo contribuyen las plataformas a amplificar teorías falsas?
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Ético y mediático</strong></td>
+              <td>Responsabilidad de los creadores de contenido y los fans</td>
+              <td>
+                ¿Qué papel tienen los influenciadores en la difusión de
+                información no verificada?
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Psicológico</strong></td>
+              <td>Apego emocional y pensamiento crítico en fandoms</td>
+              <td>
+                ¿Por qué los fans tienden a creer información sin verificar
+                cuando involucra su serie favorita?
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <hr />
+
+        <h2>📚 Ejemplos o Casos Reales</h2>
+        <ul  class="listas">
+          <li>
+            “Leak” falso de <em>Gravity Falls Season 3</em> que circuló
+            ampliamente en Twitter y Reddit.
+          </li>
+          <li>
+            Acoso a <strong>Rebeca Sugar</strong> (creadora de
+            <em>Steven Universe</em>) por decisiones artísticas.
+          </li>
+          <li>
+            Rumores sobre “cancelaciones” de <em>Inside Job</em> o
+            <em>Amphibia</em>.
+          </li>
+          <li>
+            Teorías falsas sobre <em>Rick and Morty</em> creadas por youtubers
+            para obtener clics.
+          </li>
+          <li>
+            <em>Fanarts</em> de
+            <em>Adventure Time: Fionna and Cake</em> difundidos como “nuevos
+            personajes oficiales”.
+          </li>
+        </ul>
+      </section>
+
+				<!-- Contact -->
+					<section id="contact">
+						<div class="inner">
+							<section>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<label for="name">Nombre</label>
+											<input type="text" name="name" id="name" />
+										</div>
+										<div class="field half">
+											<label for="email">Correo</label>
+											<input type="text" name="email" id="email" />
+										</div>
+										<div class="field">
+											<label for="message">Mensaje</label>
+											<textarea name="message" id="message" rows="6"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Enviar mensaje" class="primary" /></li>
+										<li><input type="reset" value="Limpiar" /></li>
+									</ul>
+								</form>
+							</section>
+							<section class="split">
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-envelope"></span>
+										<h3>Email</h3>
+										<a href="#">fandata@gmail.com</a>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span><a href="index.html">Inicio</a></span><br />
+										<span><a href="contexto.html">Contexto</a></span><br />
+										<span><a href="fandoms.html">Fandoms</a></span><br />
+									</div>
+            					</section>
+							</section>
+						</div>
+					</section>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">
+								<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
+								<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
